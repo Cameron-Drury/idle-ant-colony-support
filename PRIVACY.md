@@ -1,68 +1,43 @@
-# Privacy Policy
+# Idle Ant Colony Privacy Policy
 
-**Last updated: December 2025**
+**Updated 19 December 2026**
 
-Cameron Drury ("we", "our", or "us") operates the Idle Ant Colony mobile application (the "App"). This Privacy Policy explains how we collect, use, and protect your information.
+Cameron Drury operates Idle Ant Colony for iPhone and iPad. This page explains how version 1.4.0 handles your information and what to know if you still play an earlier version.
 
-## Information We Collect
+## Version 1.4.0
 
-### Information You Provide
-- **Colony Name**: The name you choose for your ant colony (stored locally on your device)
+You can play without creating a game account. The game has no ads, rewarded videos, advertising SDKs or third-party analytics. We do not collect your gameplay data on our servers or track you across apps and websites.
 
-### Automatically Collected Information
-- **Game Progress**: Your game data (food, ants, upgrades, achievements) is stored locally on your device
-- **Device Identifiers**: Used solely for advertising purposes through Google AdMob
+### Game saves and settings
 
-### Third-Party Services
+The game keeps your colony name, progress, achievements, gem balance, unlocked items, daily rewards and preferences on your device. It also saves timing information to calculate offline earnings, schedule reminders and decide when to ask for an App Store review.
 
-#### Google AdMob
-We use Google AdMob to display advertisements. AdMob may collect:
-- Device advertising identifiers
-- IP address
-- General location (country/region)
-- App usage data for ad personalization
+**Update the app in place to keep your colony and gems.** The game has no account-based cloud save. Deleting the app can erase local progress and unspent gems. Starting a new colony or using **Reset Game** replaces the colony and frontier but keeps your gem balance, cosmetics and permanent gem upgrades. These actions do not erase all local information.
 
-For more information, see [Google's Privacy Policy](https://policies.google.com/privacy).
+### Purchases and App Store reviews
 
-#### Apple App Store
-Purchases are processed through Apple. We do not have access to your payment information. See [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+Apple processes optional gem purchases. The game uses Apple’s StoreKit to verify purchases and stores transaction identifiers on your device so each pack is credited once. We do not receive your payment card details. Checking for pending purchases can deliver outstanding packs. It cannot reconstruct a deleted gem balance.
 
-## How We Use Information
+Apple also handles the optional App Store rating prompt. You can dismiss it and keep playing. See [Apple’s privacy policy](https://www.apple.com/legal/privacy/) for information about Apple’s services.
 
-We use collected information to:
-- Save and restore your game progress
-- Display relevant advertisements
-- Improve the app experience
+### Optional notifications
 
-## Data Storage
+If you allow notifications, the game schedules them on your device using your reward, expedition and colony status. No developer notification server is involved. Reminders may show game details on your lock screen, depending on your device settings. You can change individual reminders in the game’s **Settings** or turn off notifications for Idle Ant Colony in your device settings.
 
-- **Local Storage**: All game data is stored locally on your device
-- **No Account Required**: We do not require you to create an account
-- **No Server Storage**: We do not store your personal data on external servers
+## Earlier versions with advertising
 
-## Children's Privacy
+Older versions that display ads use Google AdMob. Those versions may share an advertising identifier, IP address, general location such as country or region, and app usage information with Google for advertising and personalisation. You can manage tracking permissions under **Settings → Privacy & Security → Tracking** on your device. See [Google’s privacy policy](https://policies.google.com/privacy) for more information.
 
-Idle Ant Colony is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe we have collected information from a child under 13, please contact us.
+Some earlier versions offered a Remove Ads purchase. Version 1.4.0 removes advertising for all players and does not offer that purchase.
 
-## Your Choices
+## Children’s privacy
 
-### Advertising
-- You can opt out of personalized ads in your device settings:
-  - iOS: Settings > Privacy > Tracking
-- You can purchase "Remove Ads" within the app to disable advertisements
+Idle Ant Colony is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe we have collected information from a child under 13, please contact us without posting the child’s details publicly.
 
-### Data Deletion
-- Uninstalling the app will delete all locally stored game data
-- To reset your progress, use the "New Game" option in the app
+## Support and privacy questions
 
-## Changes to This Policy
+You can [contact us through the support repository](https://github.com/Cameron-Drury/idle-ant-colony-support/issues/new?template=question.md). GitHub issues are public. GitHub displays your username and whatever you choose to post. Please leave out personal details, receipts, transaction IDs and payment information. See [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new policy on this page and updating the "Last updated" date.
+## Changes to this policy
 
-## Contact Us
-
-If you have questions about this Privacy Policy, please [open an issue](https://github.com/Cameron-Drury/idle-ant-colony-support/issues).
-
----
-
-*This privacy policy is effective as of December 2025.*
+We will post changes on this page and update the date above.

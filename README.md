@@ -1,34 +1,34 @@
-# Idle Ant Colony - Support
+# Idle Ant Colony Support
 
-Welcome to the official support repository for **Idle Ant Colony**!
+[Get Idle Ant Colony on the App Store](https://apps.apple.com/app/id6755945955) · [Report a bug](https://github.com/Cameron-Drury/idle-ant-colony-support/issues/new?template=bug_report.md) · [Ask a question](https://github.com/Cameron-Drury/idle-ant-colony-support/issues/new?template=question.md)
 
-## About the Game
+![Three ants carry a drop of honeydew on a leaf near their nest.](colony.jpg)
 
-Idle Ant Colony is an idle/incremental game where you build and manage your own ant colony. Tap to collect honeydew, recruit different ant types, unlock upgrades, and prestige to grow your empire!
+## Keep your colony and gems when you update
 
-## How to Get Help
+**On the device where you play, open the App Store and tap Update. Leave the game installed.** Your colony, purchased and earned gems, and unlocked styles are saved on that device. Deleting the app can erase them.
 
-### Report a Bug
-Found something not working correctly? [Open a bug report](../../issues/new?template=bug_report.md)
+In version 1.4.0, close the daily reward calendar and choose **Continue** to return to your colony. If the game only offers **Found a Colony** and you expected to see a save, stop there and [ask for help](https://github.com/Cameron-Drury/idle-ant-colony-support/issues/new?template=question.md). Avoid starting a new colony or resetting the game while troubleshooting.
 
-### Request a Feature
-Have an idea to make the game better? [Submit a feature request](../../issues/new?template=feature_request.md)
+## My gem purchase hasn’t arrived
 
-### General Questions
-For general questions or feedback, [start a discussion](../../issues/new?template=question.md)
+1. Check whether Apple has completed the purchase. If approval is pending, wait for it before buying again.
+2. On the same device, connect to the internet and reopen the game.
+3. In 1.4.0, tap your diamond balance, choose **Gems**, then tap **Check pending purchases**. This checks for packs Apple has yet to deliver.
 
-## Before Submitting
+Gem packs are consumable. Apple’s purchase history cannot recreate a spent balance or a deleted save. For billing help, see [Apple’s in-app purchase guide](https://support.apple.com/108096). Never post a receipt or transaction ID in a public issue.
 
-1. **Search existing issues** - Your question may already be answered
-2. **Include device info** - iPhone model and iOS version help us debug
-3. **Be descriptive** - The more detail, the faster we can help
+## Playing version 1.4.0
 
-## Links
+- **Explore the nest.** Drag to rotate, pinch to zoom or tap **Follow ant**. Use **View** for camera and lighting options. Tap **Surface** to see the world above.
+- **Claim daily gems.** Collect 50 gems over seven visits on different days. Missing a day pauses your progress. To reopen the calendar, tap your diamond balance, then **Gems** and **Daily rewards**.
+- **Choose reminders.** Open **Settings** in the game and find **Notifications**. You can turn off any reminder and still collect rewards. If alerts are blocked, check the game’s notification permissions in your device settings.
+- **Play without ads.** Version 1.4.0 removes ads and rewarded videos for everyone. If you previously bought Remove Ads, no further purchase is needed.
 
-- [Download on the App Store](#) *(Coming Soon)*
-- [Privacy Policy](PRIVACY.md)
-- [Copyright & Terms of Use](COPYRIGHT.md)
+## Get help
 
----
+[Search existing issues](https://github.com/Cameron-Drury/idle-ant-colony-support/issues) · [Report a bug](https://github.com/Cameron-Drury/idle-ant-colony-support/issues/new?template=bug_report.md) · [Ask a question](https://github.com/Cameron-Drury/idle-ant-colony-support/issues/new?template=question.md) · [Suggest a feature](https://github.com/Cameron-Drury/idle-ant-colony-support/issues/new?template=feature_request.md)
 
-Thank you for playing Idle Ant Colony!
+Include your device model, iOS or iPadOS version, game version and the steps that led to the problem. **GitHub issues are public.** Leave out personal information, Apple Account details and payment records. Check screenshots for private details before posting.
+
+[Privacy policy](PRIVACY.md) · [Copyright and terms of use](COPYRIGHT.md)
