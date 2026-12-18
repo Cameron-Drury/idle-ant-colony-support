@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>{{ page.title | default: 'Idle Ant Colony' | escape }}</title>
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="icon" href="{{ '/colony-icon.jpg' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/colony-icon.jpg' | relative_url }}">
+  <meta property="og:title" content="{{ page.title | default: 'Idle Ant Colony' | escape }}">
+  <meta property="og:image" content="{{ '/colony.jpg' | absolute_url }}">
+  <style>
+    :root {
+      --page: #faf9f4; --text: #354134; --ink: #1e3520; --muted: #55634e;
+      --link: #296238; --line: #d9dfcf; --soft: #e8efdf; --action: #285532;
+      --focus: #9c5510;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --page: #101a14; --text: #d3decf; --ink: #f6f7e7; --muted: #b0bcaa;
+        --link: #b8e7a3; --line: #384b39; --soft: #24392b; --action: #376a3e;
+        --focus: #ffd781;
+      }
+    }
+    * { box-sizing: border-box }
+    body { margin: 0; color: var(--text); background: var(--page); font: 1.075rem/1.63 system-ui, sans-serif; -webkit-text-size-adjust: 100% }
+    main, footer { width: min(100% - 2.5rem, 46rem); margin-inline: auto }
+    main { padding-top: clamp(1.45rem, 5vw, 3.8rem) }
+    h1,h2,h3 { color: var(--ink); font-family: ui-rounded, system-ui, sans-serif; text-wrap: pretty; line-height: 1.17; letter-spacing: -.025em }
+    h1 { display: flex; align-items: center; gap: .85rem; margin: 0 0 1.2rem; font-size: clamp(1.6rem,5.8vw,2.4rem); font-weight: 780 }
+    h1::before { content: ""; flex: none; width: clamp(3.5rem,10vw,4.7rem); aspect-ratio: 1; background: url("{{ '/colony-icon.jpg' | relative_url }}") center / cover; border-radius: 23%; box-shadow: 0 3px 9px #25190b1c }
+    h2 { margin: 1.7rem 0 .75rem; font-size: clamp(1.34rem,4.5vw,1.62rem); scroll-margin-top: 1rem }
+    h2 ~ h2 { padding-top: 1.7rem; border-top: 1px solid var(--line) }
+    h3 { margin: 1.55rem 0 .6rem; font-size: 1.15rem }
+    strong { font-weight: 660; color: var(--ink) }
+    p,ul,ol { margin: .65rem 0 1rem }
+    ol,ul { padding-left: 1.28rem }
+    li { margin: .6rem 0; padding-left: .25rem }
+    li::marker { color:var(--link); font-weight: 720 }
+    a { color: var(--link); text-underline-offset: .17em; text-decoration-thickness: .07em; overflow-wrap: anywhere }
+    a:hover { text-decoration-thickness: .13em }
+    a:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; border-radius: .3rem }
+    img { width: 100%; aspect-ratio: 3/1; display:block; border-radius: 1.05rem; object-fit: cover }
+    #idle-ant-colony-support + p, #get-help + p { display:flex; flex-wrap:wrap; font-size:0; margin: .875rem -.275rem .825rem }
+    #idle-ant-colony-support + p a, #get-help + p a {
+      display: flex; justify-content: center; align-items: center; flex: 1 0 auto; margin: .275rem; min-height: 2.85rem;
+      padding: .7rem .60rem; line-height: 1.28; color: var(--link); background: var(--soft);
+      border-radius: .9rem; text-decoration:none; font-weight: 650; font-size: 1rem; text-align:center; max-width: calc(100% - .55rem);
+    }
+    #idle-ant-colony-support + p a:first-child { background: var(--action); color:#fff }
+    #idle-ant-colony-support + p a:hover, #get-help + p a:hover { box-shadow: inset 0 0 0 2px var(--link); text-decoration: underline }
+    #idle-ant-colony-support ~ p:last-child { margin-top:2.1rem; padding-block: 1.2rem; font-size:.94rem; border-top:1px solid var(--line) }
+    footer { border-top: 1px solid var(--line); padding-block: 1.5rem 3rem; margin-top: 2.5rem; color:var(--muted); font-size: .95rem }
+    body:has(#idle-ant-colony-support) footer { display:none }
+    @media(max-width: 42rem) {
+      #idle-ant-colony-support + p a, #get-help + p a { flex: 1 1 44%; font-size: clamp(.94rem, 4.3vw, 1rem) }
+      #idle-ant-colony-support + p a:first-child { flex-basis: calc(100% - .55rem) }
+    }
+    @media (forced-colors: active) {
+      a { text-decoration: underline !important; outline: 1px solid LinkText }
+    }
+  </style>
+</head>
+<body>
+  <main>{{ content }}</main>
+  <footer><a href="{{ '/' | relative_url }}">Idle Ant Colony Support</a></footer>
+</body>
+</html>

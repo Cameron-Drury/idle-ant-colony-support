@@ -1,6 +1,6 @@
 # Idle Ant Colony Support
 
-[Get Idle Ant Colony on the App Store](https://apps.apple.com/app/id6755945955) · [Report a bug](https://github.com/Cameron-Drury/idle-ant-colony-support/issues/new?template=bug_report.md) · [Ask a question](https://github.com/Cameron-Drury/idle-ant-colony-support/issues/new?template=question.md)
+[View on the App Store](https://apps.apple.com/app/id6755945955) · [Report a bug](https://github.com/Cameron-Drury/idle-ant-colony-support/issues/new?template=bug_report.md) · [Ask a question](https://github.com/Cameron-Drury/idle-ant-colony-support/issues/new?template=question.md)
 
 ![Three ants carry a drop of honeydew on a leaf near their nest.](colony.jpg)
 
